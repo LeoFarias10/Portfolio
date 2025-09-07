@@ -1,0 +1,64 @@
+h1{
+    text-align: center;
+    background-color: crimson;
+    color: palegoldenrod;
+}
+
+h3{
+    text-align: center;
+}
+
+h5{
+    text-align: center;
+
+}
+
+p{
+    text-align: center;
+}
+
+/* Tablet 1024 x 768 */
+@media (max-width: 1024px) and (min-width: 768px) {
+    body {
+        padding: 0.9375rem;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h3 {
+        font-size: 1.25rem;
+    }
+
+    h5 {
+        font-size: 1rem;
+    }
+
+    p {
+        font-size: 0.875rem;
+    }
+}
+
+/* Smartphone pequeño 320x568 */
+@media (max-width: 320px) {
+    body {
+        padding: 0.625rem;
+    }
+
+    h1 {
+        font-size: 1.75rem;
+    }
+
+    h3 {
+        font-size: 1.125rem;
+    }
+
+    h5 {
+        font-size: 0.875rem;
+    }
+
+    p {
+        font-size: 0.75rem;
+    }
+}
